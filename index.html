@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>متجر بريق للإكسسوارات</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <nav>
+        <div class="logo">بريق <span>Jewelry</span></div>
+        <ul class="nav-links">
+            <li><a href="#home">الرئيسية</a></li>
+            <li><a href="#products">المنتجات</a></li>
+            <li><a href="#categories">الأقسام</a></li>
+            <li><a href="#offers">العروض</a></li>
+            <li><a href="#about">من نحن</a></li>
+            <li><a href="#contact">تواصل معنا</a></li>
+        </ul>
+    </nav>
+
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>تألقي بإطلالة ساحرة</h1>
+            <p>مجموعة حصرية من الإكسسوارات الراقية التي تضفي لمسة من الجمال على يومك.</p>
+            <a href="#products" class="btn">تسوقي الآن</a>
+        </div>
+    </section>
+
+    <section id="products" class="section">
+        <h2 class="section-title">وصل حديثاً</h2>
+        <div class="product-grid">
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1535632066927-ab7c9ab60908?q=80&w=400" alt="عقد ذهبي">
+                <h3>عقد كلاسيكي</h3>
+                <p>150 ريال</p>
+                <button class="add-to-cart">أضف للسلة</button>
+            </div>
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?q=80&w=400" alt="أقراط">
+                <h3>أقراط لؤلؤ</h3>
+                <p>85 ريال</p>
+                <button class="add-to-cart">أضف للسلة</button>
+            </div>
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1611591437281-460bfbe1220a?q=80&w=400" alt="خاتم">
+                <h3>خاتم ملكي</h3>
+                <p>120 ريال</p>
+                <button class="add-to-cart">أضف للسلة</button>
+            </div>
+        </div>
+    </section>
+
+    <section id="categories" class="section bg-light">
+        <h2 class="section-title">تسوّقي حسب الفئة</h2>
+        <div class="category-grid">
+            <div class="cat-item">سلاسل</div>
+            <div class="cat-item">خواتم</div>
+            <div class="cat-item">أساور</div>
+            <div class="cat-item">أقراط</div>
+        </div>
+    </section>
+
+    <section id="offers" class="section">
+        <div class="offer-banner">
+            <h2>عروض الموسم!</h2>
+            <p>خصم يصل إلى 50% على قطع مختارة</p>
+            <div class="promo-code">كود الخصم: <span>BRQ20</span></div>
+        </div>
+    </section>
+
+    <section id="about" class="section">
+        <div class="about-container">
+            <h2>قصة بريق</h2>
+            <p>نحن نؤمن أن الإكسسوار ليس مجرد زينة، بل هو تعبير عن الشخصية والجمال الداخلي. بدأنا شغفنا في عام 2024 لنقدم أفضل التصاميم العالمية بجودة استثنائية.</p>
+        </div>
+    </section>
+
+    <section id="contact" class="section bg-light">
+        <h2 class="section-title">يسعدنا تواصلك</h2>
+        <form class="contact-form">
+            <input type="text" placeholder="الاسم الكامل">
+            <input type="email" placeholder="البريد الإلكتروني">
+            <textarea placeholder="رسالتك هنا..."></textarea>
+            <button type="submit" class="btn">إرسال</button>
+        </form>
+    </section>
+
+    <footer>
+        <p>جميع الحقوق محفوظة لمتجر بريق &copy; 2026</p>
+    </footer>
+
+</body>
+</html>
+/* 1. إعدادات الألوان والمتغيرات */
+:root {
+    --primary-gold: #c5a059;       /* ذهبي كلاسيكي */
+    --accent-pink: #f8f1f1;        /* وردي فاتح جداً للخلفيات */
+    --deep-rose: #a67c52;         /* وردي غامق للنصوص */
+    --white: #ffffff;
+    --soft-gray: #f9f9f9;
+    --dark-text: #2d3436;
+    --transition: all 0.3s ease-in-out;
+}
+
+/* 2. التنسيق العام */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Tajawal', sans-serif; /* يفضل استدعاء خط تجول من Google Fonts */
+}
+
+body {
+    background-color: var(--white);
+    color: var(--dark-text);
+    scroll-behavior: smooth;
+}
+
+/* 3. شريط التنقل (Navigation) */
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1.5rem 8%;
+    background: rgba(255, 255, 255, 0.95);
+    backdrop-filter: blur(10px); /* تأثير زجاجي */
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.05);
+}
+
+.logo {
+    font-size: 1.8rem;
+    font-weight: 800;
+    color: var(--primary-gold);
+    letter-spacing: 1px;
+}
+
+.logo span {
+    color: var(--deep-rose);
+    font-weight: 300;
+    font-size: 1.2rem;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+}
+
+.nav-links li { margin-left: 25px; }
+
+.nav-links li a {
+    text-decoration: none;
+    color: var(--dark-text);
+    font-weight: 500;
+    transition: var(--transition);
+    position: relative;
+}
+
+/* خط تحت الرابط عند التمرير */
+.nav-links li a::after {
+    content: '';
+    position: absolute;
+    width: 0;
+    height: 2px;
+    bottom: -5px;
+    right: 0;
+    background-color: var(--primary-gold);
+    transition: var(--transition);
+}
+
+.nav-links li a:hover::after { width: 100%; }
+.nav-links li a:hover { color: var(--primary-gold); }
+
+/* 4. قسم البطولة (Hero Section) */
+.hero {
+    height: 90vh;
+    background: linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.3)), 
+                url('https://images.unsplash.com/photo-1515562141207-7a88fb7ce338?q=80&w=1200');
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: white;
+}
+
+.hero-content h1 {
+    font-size: 3.5rem;
+    margin-bottom: 1rem;
+    animation: fadeInDown 1s ease;
+}
+
+.btn {
+    padding: 15px 40px;
+    background: var(--primary-gold);
+    color: white;
+    border-radius: 50px;
+    text-decoration: none;
+    font-weight: bold;
+    box-shadow: 0 10px 20px rgba(197, 160, 89, 0.3);
+    transition: var(--transition);
+}
+
+.btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 15px 25px rgba(197, 160, 89, 0.4);
+}
+
+/* 5. شبكة المنتجات (Product Cards) */
+.section { padding: 80px 10%; }
+
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 40px;
+}
+
+.product-card {
+    background: white;
+    border-radius: 20px;
+    overflow: hidden;
+    transition: var(--transition);
+    border: 1px solid #eee;
+}
+
+.product-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+}
+
+.product-card img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    transition: var(--transition);
+}
+
+.product-card:hover img { transform: scale(1.05); }
+
+.product-info { padding: 20px; text-align: center; }
+
+.price {
+    color: var(--primary-gold);
+    font-weight: bold;
+    font-size: 1.2rem;
+    margin: 10px 0;
+}
+
+/* 6. الأقسام (Categories) */
+.category-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.cat-item {
+    background: var(--white);
+    padding: 40px 20px;
+    text-align: center;
+    border-radius: 15px;
+    border: 1px solid var(--accent-pink);
+    cursor: pointer;
+    transition: var(--transition);
+    font-weight: bold;
+}
+
+.cat-item:hover {
+    background: var(--primary-gold);
+    color: white;
+}
+
+/* 7. العروض (Offers) */
+.offer-banner {
+    background: linear-gradient(135deg, #a67c52 0%, #c5a059 100%);
+    color: white;
+    padding: 60px;
+    border-radius: 30px;
+    text-align: center;
+}
+
+/* 8. نموذج التواصل (Contact Form) */
+.contact-form input, .contact-form textarea {
+    width: 100%;
+    padding: 15px;
+    margin-bottom: 20px;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    background: var(--soft-gray);
+    outline: none;
+}
+
+.contact-form input:focus { border-color: var(--primary-gold); }
+
+/* أنيميشن بسيط */
+@keyframes fadeInDown {
+    from { opacity: 0; transform: translateY(-30px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* للجوال */
+@media (max-width: 768px) {
+    .nav-links { display: none; } /* يمكن إضافة قائمة هامبرغر لاحقاً */
+    .hero-content h1 { font-size: 2rem; }
+    .category-grid { grid-template-columns: 1fr 1fr; }
+}
